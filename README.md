@@ -95,6 +95,7 @@ this repo contains all my leetcode solutions that i have done yet.
 | [0020-valid-parentheses](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0132-palindrome-partitioning-ii](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0132-palindrome-partitioning-ii) |
+| [0151-reverse-words-in-a-string](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0224-basic-calculator](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0394-decode-string) |
 | [0451-sort-characters-by-frequency](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -298,6 +299,7 @@ this repo contains all my leetcode solutions that i have done yet.
 | [0019-remove-nth-node-from-end-of-list](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0031-next-permutation) |
+| [0151-reverse-words-in-a-string](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0202-happy-number) |
 | [0633-sum-of-square-numbers](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
 | [0680-valid-palindrome-ii](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
