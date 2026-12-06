@@ -16,6 +16,7 @@ this repo contains all my leetcode solutions that i have done yet.
 | [0054-spiral-matrix](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
+| [0075-sort-colors](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0239-sliding-window-maximum](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
@@ -118,6 +119,7 @@ this repo contains all my leetcode solutions that i have done yet.
 |  |
 | ------- |
 | [0018-4sum](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0436-find-right-interval](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0436-find-right-interval) |
 | [0451-sort-characters-by-frequency](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -299,6 +301,7 @@ this repo contains all my leetcode solutions that i have done yet.
 | [0019-remove-nth-node-from-end-of-list](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0151-reverse-words-in-a-string](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0202-happy-number) |
 | [0633-sum-of-square-numbers](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
@@ -425,4 +428,12 @@ this repo contains all my leetcode solutions that i have done yet.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0069-sqrtx) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/anmolkumar-dev-sudo/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
