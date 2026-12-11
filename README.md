@@ -1,7 +1,7 @@
 this repo contains all my leetcode solutions that i have done yet.
 
 <!---LeetCode Topics Start-->
-# LeetCode Topics
+# LeetCode Topics Done
 ## Array
 |  |
 | ------- |
