@@ -6,7 +6,7 @@ public:
         stack<int>s;
         vector<int>NSL(n,n),PSL(n,-1);
         for(int i=n-1;i>=0;i--){
-            while(!s.empty() && arr[i]<=arr[s.top()]){
+            while(!s.empty() && arr[i]<arr[s.top()]){
                 s.pop();
             }
             if(!s.empty())NSL[i]=s.top();
@@ -15,7 +15,7 @@ public:
         while(!s.empty())s.pop();
 
         for(int i=0;i<n;i++){
-            while(!s.empty() && arr[i]<arr[s.top()]){
+            while(!s.empty() && arr[i]<=arr[s.top()]){
                 s.pop();
             }
             if(!s.empty())PSL[i]=s.top();
